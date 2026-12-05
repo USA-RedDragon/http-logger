@@ -3,7 +3,7 @@ module github.com/USA-RedDragon/http-logger
 go 1.27.4
 
 require (
-	github.com/USA-RedDragon/configulator/v2 v2.6.0
+	github.com/USA-RedDragon/configulator/v2 v2.6.5
 	github.com/goccy/go-yaml v1.19.2
 	github.com/lmittmann/tint v1.2.1
 	github.com/spf13/cobra v1.10.2
@@ -22,9 +22,9 @@ require (
 	github.com/sosodev/duration v1.4.0 // indirect
 	github.com/urfave/cli/v3 v3.14.0 // indirect
 	github.com/vektah/gqlparser/v2 v2.5.64 // indirect
-	golang.org/x/mod v0.42.0 // indirect
+	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
-	golang.org/x/tools v0.52.0 // indirect
+	golang.org/x/tools v0.53.0 // indirect
 )
 
 tool (
